@@ -1,14 +1,14 @@
 {
  "run": "47064020256",
  "state": "running",
- "updated": "2026-12-03T08:10:32Z",
+ "updated": "2026-12-03T08:10:38Z",
  "files": [
   {
    "name": "20261203-080953_2026-12-02_Gooaye 股癌_EP719 _ garmin run 21k 02_08_28.mp3",
    "title": "2026-12-02_Gooaye 股癌_EP719 _ garmin run 21k 02_08_28",
    "state": "running",
-   "step": "轉錄中 1/6 段完成",
-   "pct": 19
+   "step": "轉錄中 5/6 段完成",
+   "pct": 75
   }
  ]
 }
