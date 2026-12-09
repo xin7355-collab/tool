@@ -1,14 +1,14 @@
 {
  "run": "48411280575",
  "state": "running",
- "updated": "2026-12-09T21:38:15Z",
+ "updated": "2026-12-09T21:38:16Z",
  "files": [
   {
    "name": "20261209-213812_2026-12-09_Gooaye 股癌_EP721 _ 🌵.mp3",
    "title": "2026-12-09_Gooaye 股癌_EP721 _ 🌵",
-   "state": "waiting",
-   "step": "排隊中",
-   "pct": 0
+   "state": "running",
+   "step": "準備音訊…",
+   "pct": 1
   }
  ]
 }
