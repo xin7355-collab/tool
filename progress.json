@@ -1,14 +1,14 @@
 {
  "run": "48988998938",
  "state": "running",
- "updated": "2026-12-12T15:06:06Z",
+ "updated": "2026-12-12T15:06:07Z",
  "files": [
   {
    "name": "20261212-150317_2026-12-12_Gooaye 股癌_EP722 _ 🦦.mp3",
    "title": "2026-12-12_Gooaye 股癌_EP722 _ 🦦",
-   "state": "running",
-   "step": "AI 校對錯字…",
-   "pct": 97
+   "state": "done",
+   "step": "完成（20320 字）",
+   "pct": 100
   }
  ]
 }
