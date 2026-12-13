@@ -1,14 +1,14 @@
 {
  "run": "49104482916",
  "state": "running",
- "updated": "2026-12-13T11:34:47Z",
+ "updated": "2026-12-13T11:34:49Z",
  "files": [
   {
    "name": "20261213-193301_黃老師算命__Lnan.mp3",
    "title": "黃老師算命",
-   "state": "waiting",
-   "step": "排隊中",
-   "pct": 0
+   "state": "running",
+   "step": "準備音訊…",
+   "pct": 1
   }
  ]
 }
