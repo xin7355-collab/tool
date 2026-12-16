@@ -1,14 +1,14 @@
 {
- "run": "49104482916",
- "state": "done",
- "updated": "2026-12-13T11:42:29Z",
+ "run": "49880032483",
+ "state": "running",
+ "updated": "2026-12-16T19:06:14Z",
  "files": [
   {
-   "name": "20261213-193301_黃老師算命__Lnan.mp3",
-   "title": "黃老師算命",
-   "state": "done",
-   "step": "完成（13206 字）",
-   "pct": 100
+   "name": "20261216-190612_2026-12-16_Gooaye 股癌_EP723 _ 🦴.mp3",
+   "title": "2026-12-16_Gooaye 股癌_EP723 _ 🦴",
+   "state": "waiting",
+   "step": "排隊中",
+   "pct": 0
   }
  ]
 }
