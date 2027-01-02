@@ -1,14 +1,14 @@
 {
- "run": "52747393844",
- "state": "done",
- "updated": "2026-12-30T12:15:42Z",
+ "run": "53319722417",
+ "state": "running",
+ "updated": "2027-01-02T15:46:56Z",
  "files": [
   {
-   "name": "20261230-121236_2026-12-30_Gooaye 股癌_EP727 _ 🏈.mp3",
-   "title": "2026-12-30_Gooaye 股癌_EP727 _ 🏈",
-   "state": "done",
-   "step": "完成（19988 字）",
-   "pct": 100
+   "name": "20270102-154655_2027-01-02_Gooaye 股癌_EP728 _ 🎆.mp3",
+   "title": "2027-01-02_Gooaye 股癌_EP728 _ 🎆",
+   "state": "waiting",
+   "step": "排隊中",
+   "pct": 0
   }
  ]
 }
